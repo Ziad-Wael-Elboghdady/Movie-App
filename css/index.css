@@ -1,0 +1,113 @@
+body {
+  background-color: #0d0d0d;
+}
+nav {
+  width: 75px;
+}
+
+.offcanvas.offcanvas-start {
+  --bs-offcanvas-width: 280px;
+}
+
+.margin-nav {
+  margin-left: 280px !important;
+}
+
+nav .offcanvas .offcanvas-body ul li .nav-link:hover {
+  color: #ff655c !important;
+}
+
+.layer {
+  background-color: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.layer h2,
+.layer h3,
+.layer p,
+.layer span {
+  transform: translateY(-30px);
+  transition: transform 0.5s;
+}
+
+.layer:hover {
+  opacity: 1;
+}
+.card .layer p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+
+  display: box;
+  line-clamp: 4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card .card-image {
+  transition: transform 0.5s ease-out;
+}
+
+.card:hover .card-image {
+  transform: scale(1.2) rotate(2deg);
+  filter: blur(3px);
+}
+
+.layer:hover h2,
+.layer:hover h3,
+.layer:hover p,
+.layer:hover span {
+  transform: translateY(0);
+}
+
+.rate-span {
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid green;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.form-control::placeholder {
+  color: #6c757d;
+}
+
+.contact-input {
+  border: none;
+  border-bottom: 1px solid;
+  border-bottom-color: rgb(206, 212, 218);
+  background-color: transparent;
+  width: 100%;
+  padding: 10px;
+
+  color: white;
+}
+
+.contact-input::placeholder {
+  color: #6c757d;
+  text-align: center;
+}
+
+.contact-input:focus {
+  outline: none;
+}
+
+.form-btn {
+  background-color: black;
+  color: #fff !important;
+  padding: 10px 25px;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  border: none;
+}
+.form-btn:hover {
+  background-color: white;
+  color: black !important;
+}
+.error-input {
+  border-bottom: #d62e33;
+}
